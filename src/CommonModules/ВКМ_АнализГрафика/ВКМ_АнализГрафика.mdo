@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="9ceb9b30-6950-5e12-8fac-547597bdcd66">
+  <name>ВКМ_АнализГрафика</name>
+  <synonym>
+    <key>ru</key>
+    <value>Анализ графика отпусков (ВКМ)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

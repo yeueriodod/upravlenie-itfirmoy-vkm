@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="ae68ee30-1def-5347-94fb-3bb894459968">
+  <producedTypes>
+    <objectType typeId="725f9f57-ee65-5043-8f75-4e8468b2812a" valueTypeId="740a500c-869e-580e-b8ff-073b82e2ceda"/>
+    <refType typeId="f6a5a3c7-43cc-54f6-84cf-5b1dc25c098f" valueTypeId="9aa9bf02-fc34-5e0c-8bd3-d76787c882d3"/>
+    <selectionType typeId="06c39880-4e1c-5968-bb3f-52d28a1871f7" valueTypeId="e6e6f89b-4e9a-51d4-87b3-e03752b9c93e"/>
+    <listType typeId="589bd9c4-394e-54e1-9e9c-f462cbc25b61" valueTypeId="40f35a77-1bff-5f18-bb13-c5fd5677f8f6"/>
+    <managerType typeId="c3e19623-29d1-554d-9cd4-b0fc1b96dcc4" valueTypeId="97432117-adf3-54fa-bead-7e18138ef476"/>
+  </producedTypes>
+  <name>ВКМ_УведомленияТелеграмБоту</name>
+  <synonym>
+    <key>ru</key>
+    <value>Уведомления телеграм-боту</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Уведомление телеграм-боту</value>
+  </objectPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="2361a3ae-72b3-508a-9679-2dc92b224b2f">
+    <name>ТекстСообщения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Текст сообщения</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <multiLine>true</multiLine>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

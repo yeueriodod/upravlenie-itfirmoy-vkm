@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="c40d3e57-0fd4-53ad-bd2e-1a26c8916968">
+  <name>ВКМ_РасчетЗарплаты</name>
+  <synonym>
+    <key>ru</key>
+    <value>Расчет зарплаты (ВКМ)</value>
+  </synonym>
+  <server>true</server>
+</mdclass:CommonModule>

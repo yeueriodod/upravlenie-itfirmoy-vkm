@@ -1,0 +1,5 @@
+*.dt
+*.log
+__pycache__/
+secrets/
+*.env

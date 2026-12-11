@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f39060a4-4491-5206-bad3-78c61114ae12">
+  <name>ВКМ_ПечатьАкта</name>
+  <synonym>
+    <key>ru</key>
+    <value>Печать акта (ВКМ)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+</mdclass:CommonModule>

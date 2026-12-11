@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d055af3-652a-5445-a786-f4e6074829c4">
+  <name>ВКМ_ЗаполнениеДемоданных</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заполнение демоданных (ВКМ)</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <privileged>true</privileged>
+</mdclass:CommonModule>
